@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="36.00" TargetName="ExampleWithCICD_L85E" TargetType="Controller" ContainsContext="false" ExportDate="Fri Nov 15 01:11:39 2024" ExportOptions="NoRawData L5KData DecoratedData ForceProtectedEncoding AllProjDocTrans">
-<Controller Use="Target" Name="ExampleWithCICD_L85E" ProcessorType="1756-L85E" MajorRev="36" MinorRev="11" MajorFaultProgram="PXX_FaultHandler" ProjectCreationDate="Fri Nov 15 01:11:00 2024" LastModifiedDate="Fri Nov 15 01:11:20 2024" SFCExecutionControl="CurrentActive" SFCRestartPosition="MostRecent" SFCLastScan="DontScan"
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="36.03" TargetName="ExampleWithCICD_L85E" TargetType="Controller" ContainsContext="false" ExportDate="Thu Jul 30 14:57:45 2026" ExportOptions="NoRawData L5KData DecoratedData ForceProtectedEncoding AllProjDocTrans">
+<Controller Use="Target" Name="ExampleWithCICD_L85E" ProcessorType="1756-L85E" MajorRev="36" MinorRev="11" MajorFaultProgram="PXX_FaultHandler" ProjectCreationDate="Thu Jul 30 14:55:57 2026" LastModifiedDate="Thu Jul 30 14:56:59 2026" SFCExecutionControl="CurrentActive" SFCRestartPosition="MostRecent" SFCLastScan="DontScan"
  CommPath="EmulateEthernet\127.0.0.1" ProjectSN="16#0000_0000" MatchProjectToController="false" CanUseRPIFromProducer="false" InhibitAutomaticFirmwareUpdate="0" PassThroughConfiguration="EnabledWithAppend" DownloadProjectDocumentationAndExtendedProperties="true" DownloadProjectCustomProperties="true" ReportMinorOverflow="false" AutoDiagsEnabled="true" WebServerEnabled="false"
 >
 <RedundancyInfo Enabled="false" KeepTestEditsOnSwitchOver="false"/>
@@ -112,6 +112,14 @@
 <Description>
 <![CDATA[Automated Testing -------------------- toggle to progress AOI testing by 1 clock cycle]]>
 </Description>
+<Data Format="L5K">
+<![CDATA[0]]>
+</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="helloworld" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write" OpcUaAccess="None">
 <Data Format="L5K">
 <![CDATA[0]]>
 </Data>
@@ -303,7 +311,7 @@ OR Boolean Logic Example]]>
 <RLLContent>
 <Rung Number="0" Type="N">
 <Text>
-<![CDATA[XIC(I_AND_1)XIC(I_AND_2)OTE(O_AND);]]>
+<![CDATA[XIC(I_AND_1)XIC(I_AND_2)ONS(helloworld)OTE(O_AND);]]>
 </Text>
 </Rung>
 </RLLContent>
